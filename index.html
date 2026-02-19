@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>FIN</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@700&display=swap');
+
+  body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: radial-gradient(circle at center, #0f2027, #203a43, #2c5364);
+    font-family: 'Montserrat', sans-serif;
+    color: #fff;
+    overflow: hidden;
+    flex-direction: column;
+  }
+
+  h1 {
+    font-size: 8em;
+    color: #ff3c3c;
+    text-shadow: 0 0 10px #ff3c3c, 0 0 20px #ff3c3c, 0 0 40px #ff3c3c;
+    margin: 0;
+    white-space: nowrap;
+    overflow: hidden;
+    border-right: .15em solid #fff;
+    width: 0;
+    animation: typing 3s steps(3) forwards, glow 1.5s infinite alternate;
+  }
+
+  p {
+    margin-top: 30px;
+    font-size: 2em;
+    color: #ffd700;
+    opacity: 0;
+    animation: fadeIn 4s ease forwards;
+    animation-delay: 3s;
+    text-align: center;
+    max-width: 80%;
+  }
+
+  @keyframes typing {
+    to { width: 7ch; } /* "GRACIAS" tiene 6 caracteres */
+  }
+
+  @keyframes glow {
+    0% { text-shadow: 0 0 10px #D64D97, 0 0 20px #D64D97, 0 0 40px #D64D97; }
+    50% { text-shadow: 0 0 20px #D474A9, 0 0 30px #D474A9, 0 0 50px #D474A9; }
+    100% { text-shadow: 0 0 10px #D64D97, 0 0 20px #D64D97, 0 0 40px #D64D97; }
+  }
+
+  @keyframes fadeIn {
+    to { opacity: 1; }
+  }
+</style>
+</head>
+<body>
+  <h1>GRACIAS</h1>
+  <p></p>
+</body>
+</html>
